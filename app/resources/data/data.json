@@ -1,0 +1,80 @@
+{
+    "events": [
+        {
+            "date": 20250115,
+            "durate": 60,
+            "hour": 14,
+            "image": "default",
+            "minute": 0,
+            "name": "Riunione Team",
+            "note": "Discussione progetto Q1",
+            "type": "Appointment"
+        },
+        {
+            "date": 20250120,
+            "durate": 60,
+            "hour": 10,
+            "image": "/app/DoItNow/resources/img/dentista.jpg",
+            "minute": 0,
+            "name": "Visita Dentistica",
+            "note": "Controllo annuale",
+            "type": "Appointment"
+        },
+        {
+            "date": 20250125,
+            "image": "default",
+            "importance": 5,
+            "name": "Consegna Relazione",
+            "note": "Relazione progetto PAO",
+            "postponable": false,
+            "type": "Deadline"
+        },
+        {
+            "date": 20250131,
+            "image": "default",
+            "importance": 3,
+            "name": "Pagamento Bolletta",
+            "note": "Bolletta elettrica",
+            "postponable": true,
+            "type": "Deadline"
+        },
+        {
+            "date": 20250110,
+            "image": "default",
+            "name": "Corso di Programmazione",
+            "note": "Lezione settimanale",
+            "recurrence": "settimanale",
+            "type": "Recursive"
+        },
+        {
+            "date": 20250106,
+            "image": "/app/DoItNow/resources/img/palestra.jpg",
+            "name": "Palestra",
+            "note": "Allenamento",
+            "recurrence": "giornaliero",
+            "type": "Recursive"
+        },
+        {
+            "image": "default",
+            "longnote": "Ricordati di comprare il libro che voleva e organizzare la festa per sabato sera. Invitare anche Paolo e Luca.",
+            "name": "Compleanno Maria",
+            "note": "Comprare regalo",
+            "type": "Reminder"
+        },
+        {
+            "image": "default",
+            "longnote": "Controllare disponibilità hotel a Barcellona per agosto. Cercare voli low cost e noleggio auto.",
+            "name": "Prenotare Vacanze",
+            "note": "Estate 2025",
+            "type": "Reminder"
+        },
+        {
+            "date": 20000919,
+            "image": "default",
+            "name": "Compleanno Maria",
+            "note": "",
+            "recurrence": "annuale",
+            "type": "Recursive"
+        }
+    ]
+}
